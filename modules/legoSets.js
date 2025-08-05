@@ -1,7 +1,19 @@
+/********************************************************************************
+* WEB700 – Assignment 06
+*
+* I declare that this assignment is my own work in accordance with Seneca's
+* Academic Integrity Policy:
+*
+* https://www.senecapolytechnic.ca/about/policies/academic-integrity-policy.html
+*
+* Name: Anju Babu Student ID: 115640245 Date: 14-06-2025
+*
+********************************************************************************/
+
 require('dotenv').config();         
 require('pg');                      
-const Sequelize = require('sequelize'); // Import Sequelize
-const Op = Sequelize.Op;            // Sequelize operator
+const Sequelize = require('sequelize'); 
+const Op = Sequelize.Op;            
 
 class LegoData {
   constructor() {
